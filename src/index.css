@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+.container{
+    width: 90%;
+}
+
+.home{
+    background-image: url(../public/images/6b9a837d-6f8d-42d5-ad45-0baba7a29f7c.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 100%;
+}
+
+.perfums{
+    background-image: url(../public/images/perfums/ChatGPT\ Image\ Apr\ 30\,\ 2026\,\ 06_31_48\ PM.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 100%;
+}
+
+.access{
+    background-image: url(../public/images/accessories/4e659fdf-128a-422a-8561-43e389ff88cf.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 100%;
+}
+
+.electric{
+    background-image: url(../public/images/electronic/667a88ae-1248-459a-b531-8ec6e15c843d.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 100%;
+}
+
+.furn{
+    background-image: url(../public/images/furniture/33abc186-967d-4de9-ba8a-f14b53ed8ad4.jpg);
+    background-position:bottom;
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 100%;
+}
+
+.cloth{
+    background-image: url(../public/images/clothes/5a8609e5-e876-440e-a63d-5d4609a45691.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 100%;
+}
